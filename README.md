@@ -40,7 +40,7 @@
 </details>
 
 <p align="center">
-  <b>Projeto feito a partir da <a href="https://www.youtube.com/watch?v=k4Rsy8GbKE0">video aula </a>com intenção de aprender e melhorar a experiência NODE. A ideia é ir desenvolvendo mais funcionalidades para esse repositório. </b>
+  <b>Project made from the <a href="https://www.youtube.com/watch?v=k4Rsy8GbKE0">video class </a> with the intention of learning and improving the NODE experience. The idea is to develop more features for this repository. </b>
 </p>
 
 <h2 id="started">🚀 Getting started</h2>
